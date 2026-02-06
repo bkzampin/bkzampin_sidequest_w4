@@ -1,3 +1,21 @@
+/*
+Week 4 — Example 4: Playable Maze (JSON + Level class + Player class)
+Course: GBDA302
+Instructors: Dr. Karen Cochrane and David Han
+Date: Feb. 5, 2026
+
+This is the "orchestrator" file:
+- Loads JSON levels (preload)
+- Builds Level objects
+- Creates/positions the Player
+- Handles input + level switching
+
+It is intentionally light on "details" because those are moved into:
+- Level.js (grid + drawing + tile meaning)
+- Player.js (position + movement rules)
+
+Based on the playable maze structure from Example 3
+*/
 
 const TS = 32;
 
