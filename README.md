@@ -7,14 +7,13 @@ GBDA302 Week 4 Example 4: layable Maze (JSON + Level class + Player class)
 ## Authors
 
 Karen Cochrane and David Han
+Brianna Zampini
 
 ---
 
 ## Description
 
-Based on example 3, creates and positions the player using preloads and loadJSON files.
-
----
+## Based on Example 3, this project loads JSON level data, creates Level objects, and positions the player. It handles input and level switching to create the maze.
 
 ## Learning Goals
 
@@ -41,5 +40,6 @@ N/A
 ## GenAI
 
 The code was written by Dr. Karen Cochrane and David Han but they used GenAI to write the comments.
+Brianna Z used genAI to aid in coding suggestions.
 
 ---
