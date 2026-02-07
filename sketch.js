@@ -37,11 +37,12 @@ function preload() {
 }
 
 function setup() {
-  /*
-  Convert raw JSON grids into Level objects.
-  levelsData.levels is an array of 2D arrays. 
-  */
-  levels = levelsData.levels.map((grid) => new Level(copyGrid(grid), TS));
+  levels = [];
+
+  for (let i = 0; i < levelsData.levels.length; i++) {
+    const grid = levelsData.levels[i];
+    levels.push(new Level(copyGrid(grid), TS));
+  }
 
   // Create a player.
   player = new Player(TS);
@@ -127,7 +128,7 @@ function copyGrid(grid) {
 
   Why copy?
   - Because Level constructor may normalize tiles (e.g., replace 2 with 0)
-  - And we don’t want to accidentally mutate the raw JSON data object. 
+  - And we don’t want to accidentally mutate the raw JSON data object.
   */
   return grid.map((row) => row.slice());
 }
